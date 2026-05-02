@@ -21,3 +21,5 @@ The filters are updated regularly as new promotional patterns emerge.
 Found something that should be blocked? Submit a PR with the new filter rule.
 
 GPLv3
+
+# PR Merge: 2026-07-27 15:10:10
